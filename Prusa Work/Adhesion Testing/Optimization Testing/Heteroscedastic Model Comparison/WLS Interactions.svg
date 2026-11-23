@@ -1,0 +1,841 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="507" height="374" viewBox="0 0 507 374">
+ <g stroke="#000000" fill="#000000" font-family="Segoe UI" font-size="12">
+  <g>
+   <clipPath id="clip1">
+    <path d="M5.5,-3.5 L5.5,89.5 L73.5,89.5 L73.5,-3.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip1)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M69.5,67.5 L72.5,67.5"/>
+     <path fill="none" d="M69.5,45.5 L72.5,45.5"/>
+     <path fill="none" d="M69.5,23.5 L72.5,23.5"/>
+     <path fill="none" d="M66.5,78.5 L72.5,78.5"/>
+     <path fill="none" d="M66.5,56.5 L72.5,56.5"/>
+     <path fill="none" d="M66.5,34.5 L72.5,34.5"/>
+     <path fill="none" d="M66.5,12.5 L72.5,12.5"/>
+    </g>
+    <text stroke="none" x="64.5" y="78.5" dy="4.97" text-anchor="end">0</text>
+    <text stroke="none" x="64.5" y="56.5" dy="4.97" text-anchor="end">50</text>
+    <text stroke="none" x="64.5" y="34.5" dy="4.97" text-anchor="end">100</text>
+    <text stroke="none" x="64.5" y="12.5" dy="4.97" text-anchor="end">150</text>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip2">
+    <path d="M5.5,-3.5 L5.5,89.5 L73.5,89.5 L73.5,-3.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip2)">
+    <g fill="#FFFFFF">
+     <g transform="translate(13.5,42.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Adhesion </text>
+      </g>
+     </g>
+     <g transform="translate(29.5,42.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Strength</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip3">
+    <path d="M5.5,80.5 L5.5,173.5 L73.5,173.5 L73.5,80.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip3)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M69.5,151.5 L72.5,151.5"/>
+     <path fill="none" d="M69.5,129.5 L72.5,129.5"/>
+     <path fill="none" d="M69.5,107.5 L72.5,107.5"/>
+     <path fill="none" d="M66.5,162.5 L72.5,162.5"/>
+     <path fill="none" d="M66.5,140.5 L72.5,140.5"/>
+     <path fill="none" d="M66.5,118.5 L72.5,118.5"/>
+     <path fill="none" d="M66.5,96.5 L72.5,96.5"/>
+    </g>
+    <text stroke="none" x="64.5" y="162.5" dy="4.97" text-anchor="end">0</text>
+    <text stroke="none" x="64.5" y="140.5" dy="4.97" text-anchor="end">50</text>
+    <text stroke="none" x="64.5" y="118.5" dy="4.97" text-anchor="end">100</text>
+    <text stroke="none" x="64.5" y="96.5" dy="4.97" text-anchor="end">150</text>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip4">
+    <path d="M5.5,80.5 L5.5,173.5 L73.5,173.5 L73.5,80.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip4)">
+    <g fill="#FFFFFF">
+     <g transform="translate(13.5,126.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Adhesion </text>
+      </g>
+     </g>
+     <g transform="translate(29.5,126.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Strength</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip5">
+    <path d="M5.5,164.5 L5.5,257.5 L73.5,257.5 L73.5,164.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip5)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M69.5,235.5 L72.5,235.5"/>
+     <path fill="none" d="M69.5,213.5 L72.5,213.5"/>
+     <path fill="none" d="M69.5,191.5 L72.5,191.5"/>
+     <path fill="none" d="M66.5,246.5 L72.5,246.5"/>
+     <path fill="none" d="M66.5,224.5 L72.5,224.5"/>
+     <path fill="none" d="M66.5,202.5 L72.5,202.5"/>
+     <path fill="none" d="M66.5,180.5 L72.5,180.5"/>
+    </g>
+    <text stroke="none" x="64.5" y="246.5" dy="4.97" text-anchor="end">0</text>
+    <text stroke="none" x="64.5" y="224.5" dy="4.97" text-anchor="end">50</text>
+    <text stroke="none" x="64.5" y="202.5" dy="4.97" text-anchor="end">100</text>
+    <text stroke="none" x="64.5" y="180.5" dy="4.97" text-anchor="end">150</text>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip6">
+    <path d="M5.5,164.5 L5.5,257.5 L73.5,257.5 L73.5,164.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip6)">
+    <g fill="#FFFFFF">
+     <g transform="translate(13.5,210.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Adhesion </text>
+      </g>
+     </g>
+     <g transform="translate(29.5,210.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Strength</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip7">
+    <path d="M5.5,248.5 L5.5,341.5 L73.5,341.5 L73.5,248.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip7)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M69.5,319.5 L72.5,319.5"/>
+     <path fill="none" d="M69.5,297.5 L72.5,297.5"/>
+     <path fill="none" d="M69.5,275.5 L72.5,275.5"/>
+     <path fill="none" d="M66.5,330.5 L72.5,330.5"/>
+     <path fill="none" d="M66.5,308.5 L72.5,308.5"/>
+     <path fill="none" d="M66.5,286.5 L72.5,286.5"/>
+     <path fill="none" d="M66.5,264.5 L72.5,264.5"/>
+    </g>
+    <text stroke="none" x="64.5" y="330.5" dy="4.97" text-anchor="end">0</text>
+    <text stroke="none" x="64.5" y="308.5" dy="4.97" text-anchor="end">50</text>
+    <text stroke="none" x="64.5" y="286.5" dy="4.97" text-anchor="end">100</text>
+    <text stroke="none" x="64.5" y="264.5" dy="4.97" text-anchor="end">150</text>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip8">
+    <path d="M5.5,248.5 L5.5,341.5 L73.5,341.5 L73.5,248.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip8)">
+    <g fill="#FFFFFF">
+     <g transform="translate(13.5,294.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Adhesion </text>
+      </g>
+     </g>
+     <g transform="translate(29.5,294.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="middle">Strength</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="72.5" y="0.5" width="98" height="84"/>
+   <rect stroke="none" x="79.5" y="6.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip9">
+     <path d="M79.5,6.5 L79.5,78.5 L163.5,78.5 L163.5,6.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip9)">
+     <text stroke="none" x="121.5" y="42.5" text-anchor="middle">Printing</text>
+     <text stroke="none" x="121.5" y="54.5" text-anchor="middle">Temperature</text>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M72.5,84.5 L72.5,0.5 L170.5,0.5 L170.5,84.5 L72.5,84.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="72.5" y="84.5" width="98" height="84"/>
+   <rect stroke="none" x="79.5" y="90.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip10">
+     <path d="M79.5,90.5 L79.5,162.5 L163.5,162.5 L163.5,90.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip10)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M79.5,129.83 L86.5,128.28 L93.5,126.87 L100.5,125.6 L107.5,124.46 L114.5,123.45 L121.5,122.57 L128.5,121.83 L135.5,121.23 L142.5,120.75 L149.5,120.41"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M79.5,131.79 L86.5,130.25 L93.5,128.84 L100.5,127.56 L107.5,126.42 L114.5,125.41 L121.5,124.54 L128.5,123.8 L135.5,123.19 L142.5,122.72 L149.5,122.38"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="163.5" y="120.5" dy="-2.34" text-anchor="end">0.3</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="163.5" y="134.5" dy="-2.34" text-anchor="end">0.6</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M72.5,168.5 L72.5,84.5 L170.5,84.5 L170.5,168.5 L72.5,168.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="72.5" y="168.5" width="98" height="84"/>
+   <rect stroke="none" x="79.5" y="174.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip11">
+     <path d="M79.5,174.5 L79.5,246.5 L163.5,246.5 L163.5,174.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip11)">
+     <g stroke="#D44958">
+      <path fill="none" d="M79.5,206.38 L86.5,205.09 L93.5,203.93 L100.5,202.91 L107.5,202.02 L114.5,201.26 L121.5,200.64 L128.5,200.15 L135.5,199.79 L142.5,199.57 L149.5,199.48"/>
+     </g>
+     <g stroke="#289ABE">
+      <path fill="none" d="M79.5,219.39 L86.5,217.6 L93.5,215.94 L100.5,214.41 L107.5,213.02 L114.5,211.76 L121.5,210.63 L128.5,209.64 L135.5,208.78 L142.5,208.06 L149.5,207.47"/>
+     </g>
+     <g fill="#D44958" font-size="9">
+      <text stroke="none" x="163.5" y="199.5" dy="-2.34" text-anchor="end">0.2</text>
+     </g>
+     <g fill="#289ABE" font-size="9">
+      <text stroke="none" x="163.5" y="213.5" dy="-2.34" text-anchor="end">0.3</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M72.5,252.5 L72.5,168.5 L170.5,168.5 L170.5,252.5 L72.5,252.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="72.5" y="252.5" width="98" height="84"/>
+   <rect stroke="none" x="79.5" y="258.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip12">
+     <path d="M79.5,258.5 L79.5,330.5 L163.5,330.5 L163.5,258.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip12)">
+     <g stroke="#D44958">
+      <path fill="none" d="M79.5,313.48 L86.5,312.51 L93.5,311.67 L100.5,310.97 L107.5,310.4 L114.5,309.96 L121.5,309.66 L128.5,309.49 L135.5,309.45 L142.5,309.55 L149.5,309.79"/>
+     </g>
+     <g stroke="#289ABE">
+      <path fill="none" d="M79.5,290 L86.5,287.89 L93.5,285.91 L100.5,284.06 L107.5,282.35 L114.5,280.77 L121.5,279.32 L128.5,278.01 L135.5,276.83 L142.5,275.78 L149.5,274.87"/>
+     </g>
+     <g fill="#D44958" font-size="9">
+      <text stroke="none" x="163.5" y="309.5" dy="-2.34" text-anchor="end">1.5</text>
+     </g>
+     <g fill="#289ABE" font-size="9">
+      <text stroke="none" x="163.5" y="274.5" dy="-2.34" text-anchor="end">2.5</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M72.5,336.5 L72.5,252.5 L170.5,252.5 L170.5,336.5 L72.5,336.5"/>
+  </g>
+  <g>
+   <clipPath id="clip13">
+    <path d="M69.5,336.5 L69.5,368.5 L174.5,368.5 L174.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip13)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M88.5,336.5 L88.5,339.5"/>
+     <path fill="none" d="M105.5,336.5 L105.5,339.5"/>
+     <path fill="none" d="M123.5,336.5 L123.5,339.5"/>
+     <path fill="none" d="M140.5,336.5 L140.5,339.5"/>
+     <path fill="none" d="M158.5,336.5 L158.5,339.5"/>
+     <path fill="none" d="M79.5,336.5 L79.5,342.5"/>
+     <path fill="none" d="M97.5,336.5 L97.5,342.5"/>
+     <path fill="none" d="M114.5,336.5 L114.5,342.5"/>
+     <path fill="none" d="M132.5,336.5 L132.5,342.5"/>
+     <path fill="none" d="M149.5,336.5 L149.5,342.5"/>
+    </g>
+    <g>
+     <g transform="translate(79.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">200</text>
+      </g>
+     </g>
+     <g transform="translate(97.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">210</text>
+      </g>
+     </g>
+     <g transform="translate(114.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">220</text>
+      </g>
+     </g>
+     <g transform="translate(132.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">230</text>
+      </g>
+     </g>
+     <g transform="translate(149.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">240</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip14">
+    <path d="M69.5,336.5 L69.5,368.5 L174.5,368.5 L174.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip14)"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="170.5" y="0.5" width="98" height="84"/>
+   <rect stroke="none" x="177.5" y="6.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip15">
+     <path d="M177.5,6.5 L177.5,78.5 L261.5,78.5 L261.5,6.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip15)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M177.5,45.83 L184.5,45.33 L191.5,44.99 L198.5,44.8 L205.5,44.77 L212.5,44.89 L219.5,45.16 L226.5,45.59 L233.5,46.17 L240.5,46.9 L247.5,47.79"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M177.5,36.41 L184.5,35.92 L191.5,35.58 L198.5,35.39 L205.5,35.36 L212.5,35.47 L219.5,35.75 L226.5,36.17 L233.5,36.75 L240.5,37.49 L247.5,38.38"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="261.5" y="52.5" dy="-2.34" text-anchor="end">200</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="261.5" y="38.5" dy="-2.34" text-anchor="end">240</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M170.5,84.5 L170.5,0.5 L268.5,0.5 L268.5,84.5 L170.5,84.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="170.5" y="84.5" width="98" height="84"/>
+   <rect stroke="none" x="177.5" y="90.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip16">
+     <path d="M177.5,90.5 L177.5,162.5 L261.5,162.5 L261.5,90.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip16)">
+     <text stroke="none" x="219.5" y="126.5" text-anchor="middle">Speed</text>
+     <text stroke="none" x="219.5" y="138.5" text-anchor="middle">Multiplier</text>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M170.5,168.5 L170.5,84.5 L268.5,84.5 L268.5,168.5 L170.5,168.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="170.5" y="168.5" width="98" height="84"/>
+   <rect stroke="none" x="177.5" y="174.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip17">
+     <path d="M177.5,174.5 L177.5,246.5 L261.5,246.5 L261.5,174.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip17)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M177.5,202.2 L184.5,201.7 L191.5,201.36 L198.5,201.17 L205.5,201.14 L212.5,201.26 L219.5,201.53 L226.5,201.96 L233.5,202.54 L240.5,203.27 L247.5,204.16"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M177.5,212.7 L184.5,212.2 L191.5,211.86 L198.5,211.67 L205.5,211.64 L212.5,211.76 L219.5,212.03 L226.5,212.46 L233.5,213.04 L240.5,213.77 L247.5,214.66"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="261.5" y="204.5" dy="-2.34" text-anchor="end">0.2</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="261.5" y="218.5" dy="-2.34" text-anchor="end">0.3</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M170.5,252.5 L170.5,168.5 L268.5,168.5 L268.5,252.5 L170.5,252.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="170.5" y="252.5" width="98" height="84"/>
+   <rect stroke="none" x="177.5" y="258.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip18">
+     <path d="M177.5,258.5 L177.5,330.5 L261.5,330.5 L261.5,258.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip18)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M177.5,310.9 L184.5,310.4 L191.5,310.06 L198.5,309.88 L205.5,309.84 L212.5,309.96 L219.5,310.23 L226.5,310.66 L233.5,311.24 L240.5,311.97 L247.5,312.86"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M177.5,281.71 L184.5,281.21 L191.5,280.87 L198.5,280.68 L205.5,280.65 L212.5,280.77 L219.5,281.04 L226.5,281.47 L233.5,282.05 L240.5,282.78 L247.5,283.67"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="261.5" y="312.5" dy="-2.34" text-anchor="end">1.5</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="261.5" y="283.5" dy="-2.34" text-anchor="end">2.5</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M170.5,336.5 L170.5,252.5 L268.5,252.5 L268.5,336.5 L170.5,336.5"/>
+  </g>
+  <g>
+   <clipPath id="clip19">
+    <path d="M167.5,336.5 L167.5,368.5 L272.5,368.5 L272.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip19)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M189.5,336.5 L189.5,339.5"/>
+     <path fill="none" d="M212.5,336.5 L212.5,339.5"/>
+     <path fill="none" d="M235.5,336.5 L235.5,339.5"/>
+     <path fill="none" d="M259.5,336.5 L259.5,339.5"/>
+     <path fill="none" d="M177.5,336.5 L177.5,342.5"/>
+     <path fill="none" d="M200.5,336.5 L200.5,342.5"/>
+     <path fill="none" d="M224.5,336.5 L224.5,342.5"/>
+     <path fill="none" d="M247.5,336.5 L247.5,342.5"/>
+    </g>
+    <g>
+     <g transform="translate(177.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.3</text>
+      </g>
+     </g>
+     <g transform="translate(200.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.4</text>
+      </g>
+     </g>
+     <g transform="translate(224.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.5</text>
+      </g>
+     </g>
+     <g transform="translate(247.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.6</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip20">
+    <path d="M167.5,336.5 L167.5,368.5 L272.5,368.5 L272.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip20)"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="268.5" y="0.5" width="98" height="84"/>
+   <rect stroke="none" x="275.5" y="6.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip21">
+     <path d="M275.5,6.5 L275.5,78.5 L359.5,78.5 L359.5,6.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip21)">
+     <g stroke="#D44958">
+      <path fill="none" d="M275.5,38.38 L282.5,39.68 L289.5,40.98 L296.5,42.28 L303.5,43.59 L310.5,44.89 L317.5,46.19 L324.5,47.49 L331.5,48.79 L338.5,50.09 L345.5,51.39"/>
+     </g>
+     <g stroke="#289ABE">
+      <path fill="none" d="M275.5,31.48 L282.5,32.28 L289.5,33.08 L296.5,33.88 L303.5,34.68 L310.5,35.47 L317.5,36.27 L324.5,37.07 L331.5,37.87 L338.5,38.67 L345.5,39.47"/>
+     </g>
+     <g fill="#D44958" font-size="9">
+      <text stroke="none" x="359.5" y="53.5" dy="-2.34" text-anchor="end">200</text>
+     </g>
+     <g fill="#289ABE" font-size="9">
+      <text stroke="none" x="359.5" y="39.5" dy="-2.34" text-anchor="end">240</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M268.5,84.5 L268.5,0.5 L366.5,0.5 L366.5,84.5 L268.5,84.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="268.5" y="84.5" width="98" height="84"/>
+   <rect stroke="none" x="275.5" y="90.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip22">
+     <path d="M275.5,90.5 L275.5,162.5 L359.5,162.5 L359.5,90.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip22)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M275.5,118.2 L282.5,119.25 L289.5,120.3 L296.5,121.35 L303.5,122.4 L310.5,123.45 L317.5,124.5 L324.5,125.55 L331.5,126.6 L338.5,127.65 L345.5,128.7"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M275.5,120.16 L282.5,121.21 L289.5,122.26 L296.5,123.31 L303.5,124.36 L310.5,125.41 L317.5,126.46 L324.5,127.51 L331.5,128.56 L338.5,129.61 L345.5,130.66"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="359.5" y="128.5" dy="-2.34" text-anchor="end">0.3</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="359.5" y="142.5" dy="-2.34" text-anchor="end">0.6</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M268.5,168.5 L268.5,84.5 L366.5,84.5 L366.5,168.5 L268.5,168.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="268.5" y="168.5" width="98" height="84"/>
+   <rect stroke="none" x="275.5" y="174.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip23">
+     <path d="M275.5,174.5 L275.5,246.5 L359.5,246.5 L359.5,174.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip23)">
+     <text stroke="none" x="317.5" y="210.5" text-anchor="middle">Z Offset</text>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M268.5,252.5 L268.5,168.5 L366.5,168.5 L366.5,252.5 L268.5,252.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="268.5" y="252.5" width="98" height="84"/>
+   <rect stroke="none" x="275.5" y="258.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip24">
+     <path d="M275.5,258.5 L275.5,330.5 L359.5,330.5 L359.5,258.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip24)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M275.5,304.71 L282.5,305.76 L289.5,306.81 L296.5,307.86 L303.5,308.91 L310.5,309.96 L317.5,311.01 L324.5,312.06 L331.5,313.11 L338.5,314.16 L345.5,315.21"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M275.5,275.52 L282.5,276.57 L289.5,277.62 L296.5,278.67 L303.5,279.72 L310.5,280.77 L317.5,281.82 L324.5,282.87 L331.5,283.92 L338.5,284.97 L345.5,286.02"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="359.5" y="315.5" dy="-2.34" text-anchor="end">1.5</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="359.5" y="286.5" dy="-2.34" text-anchor="end">2.5</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M268.5,336.5 L268.5,252.5 L366.5,252.5 L366.5,336.5 L268.5,336.5"/>
+  </g>
+  <g>
+   <clipPath id="clip25">
+    <path d="M265.5,336.5 L265.5,368.5 L370.5,368.5 L370.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip25)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M275.5,336.5 L275.5,342.5"/>
+     <path fill="none" d="M289.5,336.5 L289.5,342.5"/>
+     <path fill="none" d="M303.5,336.5 L303.5,342.5"/>
+     <path fill="none" d="M317.5,336.5 L317.5,342.5"/>
+     <path fill="none" d="M331.5,336.5 L331.5,342.5"/>
+     <path fill="none" d="M345.5,336.5 L345.5,342.5"/>
+     <path fill="none" d="M359.5,336.5 L359.5,342.5"/>
+    </g>
+    <g>
+     <g transform="translate(275.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.2</text>
+      </g>
+     </g>
+     <g transform="translate(289.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.22</text>
+      </g>
+     </g>
+     <g transform="translate(303.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.24</text>
+      </g>
+     </g>
+     <g transform="translate(317.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.26</text>
+      </g>
+     </g>
+     <g transform="translate(331.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.28</text>
+      </g>
+     </g>
+     <g transform="translate(345.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.3</text>
+      </g>
+     </g>
+     <g transform="translate(359.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">0.32</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip26">
+    <path d="M265.5,336.5 L265.5,368.5 L370.5,368.5 L370.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip26)"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="366.5" y="0.5" width="98" height="84"/>
+   <rect stroke="none" x="373.5" y="6.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip27">
+     <path d="M373.5,6.5 L373.5,78.5 L457.5,78.5 L457.5,6.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip27)">
+     <g stroke="#D44958">
+      <path fill="none" d="M373.5,61.48 L380.5,57.38 L387.5,53.68 L394.5,50.36 L401.5,47.43 L408.5,44.89 L415.5,42.73 L422.5,40.97 L429.5,39.59 L436.5,38.6 L443.5,38"/>
+     </g>
+     <g stroke="#289ABE">
+      <path fill="none" d="M373.5,57.79 L380.5,52.55 L387.5,47.7 L394.5,43.23 L401.5,39.16 L408.5,35.47 L415.5,32.18 L422.5,29.27 L429.5,26.75 L436.5,24.62 L443.5,22.87"/>
+     </g>
+     <g fill="#D44958" font-size="9">
+      <text stroke="none" x="457.5" y="38.5" dy="-2.34" text-anchor="end">200</text>
+     </g>
+     <g fill="#289ABE" font-size="9">
+      <text stroke="none" x="457.5" y="22.5" dy="-2.34" text-anchor="end">240</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M366.5,84.5 L366.5,0.5 L464.5,0.5 L464.5,84.5 L366.5,84.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="366.5" y="84.5" width="98" height="84"/>
+   <rect stroke="none" x="373.5" y="90.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip28">
+     <path d="M373.5,90.5 L373.5,162.5 L457.5,162.5 L457.5,90.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip28)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M373.5,142.9 L380.5,138.23 L387.5,133.95 L394.5,130.06 L401.5,126.56 L408.5,123.45 L415.5,120.72 L422.5,118.39 L429.5,116.44 L436.5,114.88 L443.5,113.71"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M373.5,144.86 L380.5,140.2 L387.5,135.92 L394.5,132.03 L401.5,128.52 L408.5,125.41 L415.5,122.69 L422.5,120.35 L429.5,118.4 L436.5,116.84 L443.5,115.67"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="457.5" y="113.5" dy="-2.34" text-anchor="end">0.3</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="457.5" y="127.5" dy="-2.34" text-anchor="end">0.6</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M366.5,168.5 L366.5,84.5 L464.5,84.5 L464.5,168.5 L366.5,168.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="366.5" y="168.5" width="98" height="84"/>
+   <rect stroke="none" x="373.5" y="174.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip29">
+     <path d="M373.5,174.5 L373.5,246.5 L457.5,246.5 L457.5,174.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip29)">
+     <g stroke="#F0C1C6" stroke-dasharray="2, 2">
+      <path fill="none" d="M373.5,220.71 L380.5,216.04 L387.5,211.77 L394.5,207.88 L401.5,204.37 L408.5,201.26 L415.5,198.53 L422.5,196.2 L429.5,194.25 L436.5,192.69 L443.5,191.52"/>
+     </g>
+     <g stroke="#C0E6F2" stroke-dasharray="2, 2">
+      <path fill="none" d="M373.5,231.21 L380.5,226.54 L387.5,222.27 L394.5,218.38 L401.5,214.87 L408.5,211.76 L415.5,209.03 L422.5,206.7 L429.5,204.75 L436.5,203.19 L443.5,202.02"/>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#F0C1C6" font-size="9">
+      <text stroke="none" x="457.5" y="191.5" dy="-2.34" text-anchor="end">0.2</text>
+     </g>
+     <g stroke-dasharray="2, 2" fill="#C0E6F2" font-size="9">
+      <text stroke="none" x="457.5" y="205.5" dy="-2.34" text-anchor="end">0.3</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M366.5,252.5 L366.5,168.5 L464.5,168.5 L464.5,252.5 L366.5,252.5"/>
+  </g>
+  <g fill="#FFFFFF">
+   <rect stroke="none" x="366.5" y="252.5" width="98" height="84"/>
+   <rect stroke="none" x="373.5" y="258.5" width="84" height="72"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip30">
+     <path d="M373.5,258.5 L373.5,330.5 L457.5,330.5 L457.5,258.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip30)">
+     <text stroke="none" x="415.5" y="294.5" text-anchor="middle">Flow</text>
+     <text stroke="none" x="415.5" y="306.5" text-anchor="middle">Multiplier</text>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M366.5,336.5 L366.5,252.5 L464.5,252.5 L464.5,336.5 L366.5,336.5"/>
+  </g>
+  <g>
+   <clipPath id="clip31">
+    <path d="M363.5,336.5 L363.5,368.5 L468.5,368.5 L468.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip31)">
+    <g stroke="#A5A5A5">
+     <path fill="none" d="M380.5,336.5 L380.5,342.5"/>
+     <path fill="none" d="M394.5,336.5 L394.5,342.5"/>
+     <path fill="none" d="M408.5,336.5 L408.5,342.5"/>
+     <path fill="none" d="M422.5,336.5 L422.5,342.5"/>
+     <path fill="none" d="M436.5,336.5 L436.5,342.5"/>
+     <path fill="none" d="M450.5,336.5 L450.5,342.5"/>
+    </g>
+    <g>
+     <g transform="translate(380.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">1.6</text>
+      </g>
+     </g>
+     <g transform="translate(394.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">1.8</text>
+      </g>
+     </g>
+     <g transform="translate(408.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">2</text>
+      </g>
+     </g>
+     <g transform="translate(422.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">2.2</text>
+      </g>
+     </g>
+     <g transform="translate(436.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">2.4</text>
+      </g>
+     </g>
+     <g transform="translate(450.5,344.5)">
+      <g transform="rotate(-90)">
+       <text stroke="none" dy="4.97" text-anchor="end">2.6</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <clipPath id="clip32">
+    <path d="M363.5,336.5 L363.5,368.5 L468.5,368.5 L468.5,336.5 z" clip-rule="evenodd"/>
+   </clipPath>
+   <g clip-path="url(#clip32)"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip33">
+     <path d="M464.5,5.5 L464.5,79.5 L502.5,79.5 L502.5,5.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip33)">
+     <g fill="#FFFFFF" font-size="10">
+      <text stroke="none" x="494.3" y="42.5" text-anchor="middle">Printing</text>
+      <text stroke="none" x="479.3" y="42.5" text-anchor="middle">Temperature</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M464.5,84.5 L464.5,0.5"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip34">
+     <path d="M464.5,89.5 L464.5,163.5 L502.5,163.5 L502.5,89.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip34)">
+     <g fill="#FFFFFF" font-size="10">
+      <text stroke="none" x="494.3" y="126.5" text-anchor="middle">Speed</text>
+      <text stroke="none" x="479.3" y="126.5" text-anchor="middle">Multiplier</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M464.5,168.5 L464.5,84.5"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip35">
+     <path d="M464.5,173.5 L464.5,247.5 L502.5,247.5 L502.5,173.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip35)">
+     <g fill="#FFFFFF" font-size="10">
+      <text stroke="none" x="479.3" y="210.5" text-anchor="middle">Z Offset</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M464.5,252.5 L464.5,168.5"/>
+  </g>
+  <g>
+   <g>
+    <clipPath id="clip36">
+     <path d="M464.5,257.5 L464.5,331.5 L502.5,331.5 L502.5,257.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip36)">
+     <g fill="#FFFFFF" font-size="10">
+      <text stroke="none" x="494.3" y="294.5" text-anchor="middle">Flow</text>
+      <text stroke="none" x="479.3" y="294.5" text-anchor="middle">Multiplier</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g stroke-linecap="square" stroke="#A5A5A5">
+   <path fill="none" d="M464.5,336.5 L464.5,252.5"/>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,11 @@
+Term,SLS,WLS,LNT,LLV
+Intercept,91.460241,91.677794,4.4794247,91.100635
+"Printing Temperature(200,240)",12.105714,10.717424,0.1722006,14.066621
+"Speed Multiplier(0.3,0.6)",-1.228116,-2.234808,-0.010924,-1.270312
+"Z Offset(0.2,0.3)",-11.01319,-11.95576,-0.171463,-9.964403
+"Flow Multiplier(1.5,2.5)",31.197009,33.241976,0.4432403,29.390033
+Printing Temperature*Z Offset,5.2700558,2.8603615,0.0832983,6.1750539
+Printing Temperature*Flow Multiplier,5.6401547,6.5120822,0.0185359,7.3509529
+Printing Temperature*Printing Temperature,-4.546073,-3.80554,-0.106788,-7.580119
+Speed Multiplier*Speed Multiplier,-3.138128,-4.37279,-0.015941,-0.22245
+Flow Multiplier*Flow Multiplier,-9.59398,-11.05462,-0.187619,-9.885766

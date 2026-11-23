@@ -400,4 +400,63 @@ Same as [variance testing](#printed-geometry-1)
 ### Experimental Notes
 See this [file](/Optimization%20Testing/Optimal%20Design%20Runs.xlsx).
 
-### Results
+### Initial Results
+**Standard Least Squares Model**
+We start by building a standard least squares regression model with the same terms used to build the runs.
+
+*Model Validation*
+There is a clear megaphone shape in residuals by predicted value, implying that variance in adhesion strength increases as adhesion strength increases. Standard least squares models assume homoskedasticity, which appears to be violated here.
+
+*Model Comparison*
+I modeled the data collected here with standard least squares, ln-transformed adhesion strength data, box-cox-transformed data, weighted least squares, and log-linear variance models. All of these results show similar model effects for each term, but differ in which terms they find statistically significant.
+
+### Wider Variance Search
+When building our runs, we relied on an assumption of homoskedasticity, and so placed many replicates at the center point of the design space. Now knowing that variance changes with adhesion strength, it's important that we get estimate of the pure error across the entire workspace. Points were hand-chosen for this with the following logic:
+
+1) Using the SLS model, predicted responses range from ~20 lbs to ~140 lbs, which I break up into 20 lb bins (20 to 40, 40 to 60, etc.) for a total of 6 bins.
+2) From each bin, I select one point to replicate (true replicate, including mandrel)
+3) When selecting points, I make sure across the 6 bins, all 6 mandrels are used (different mandrel for each bin) so as to increase testing efficiency
+4) I try to select points with predicted value at the middle of each bin and I avoid points which are outside +/- 2 on externally studentized residuals from the SLS model to avoid using potentially outlying points.
+
+It should be ok to use SLS to estimate predicted adhesion strength like this, as the model effects on mean predicted adhesion strength are relatively stable against heteroskedasticity.
+
+I run these samples twice to get 2 repeats in a wider range across the design space.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*New Model Selection*
+Normalizing residuals by adhesion strength produces a well behaved set of residuals
+
+ We need a model that can handle heteroskedasticity. Plotting residuals normalized by predicted adhesion strength vs predicted adhesion strength reveals a well-behaved residual plot. This implies that there is a multiplicative effect between adhesion strength and the residual, also implying a multiplicative effect between at least some model terms and residual. We observe no skewness (no slope to normalized residuals), and no severe outliers (outside $\pm$4 on externally studentized residuals plot). The [loglinear variance model](https://community.jmp.com/t5/Discussions/how-do-i-run-a-model-with-Heteroscedasticity-consistent-standard/td-p/11109/lang/code/ko-KR) estimates variance as:
+
+$$\text{Variance}(y) = e^{Z \lambda}$$
+
+Where "the columns of $Z$ are the regressors for the variance of the response" and "$\lambda$ represents the parameters of the variance model". This model is well able to capture the expected multiplicative effect between model terms and the residual. We include all main effects in the variance model.
+
+**Loglinear Variance Model Validation**
+Residual by predicted now look good: no "bell shape", no skew, no significant offset. Studentized residuals Shows 3 points outside of 2 (in yellow) and one additional point outside of 2 when the first 3 have been excluded (in orange). However, these points weren't excluded as outliers
+
+**Model Results**
+Significant terms on the mean estimate model:
+- Temp
+- Z offset
+- Flow
+- Temp * Z offset
+- Temp * Flow
+- Temp * Temp
+- Flow * Flow
+
+Note that the only model terms deemed insignificant were speed and speed^2. Seeing that almost all model terms were 

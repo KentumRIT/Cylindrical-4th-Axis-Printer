@@ -1,0 +1,2147 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="494"
+   height="374"
+   viewBox="0 0 494 374"
+   version="1.1"
+   id="svg325"
+   sodipodi:docname="LN Transformed Interactions.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs325" />
+  <sodipodi:namedview
+     id="namedview325"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.5352158"
+     inkscape:cx="340.34303"
+     inkscape:cy="239.38003"
+     inkscape:window-width="2100"
+     inkscape:window-height="1225"
+     inkscape:window-x="4792"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg325" />
+  <rect
+     style="fill:#c7ffff;fill-opacity:1;stroke:none;stroke-width:27.6782"
+     id="rect326"
+     width="391.83936"
+     height="335.82169"
+     x="59.568726"
+     y="0.66893929" />
+  <g
+     stroke="#000000"
+     fill="#000000"
+     font-family="Segoe UI"
+     font-size="12"
+     id="g325">
+    <g
+       id="g14">
+      <clipPath
+         id="clip1">
+        <path
+           d="M5.5,-3.5 L5.5,89.5 L60.5,89.5 L60.5,-3.5 z"
+           clip-rule="evenodd"
+           id="path1" />
+      </clipPath>
+      <g
+         clip-path="url(#clip1)"
+         id="g13">
+        <g
+           stroke="#A5A5A5"
+           id="g11">
+          <path
+             fill="none"
+             d="M56.5,78.5 L59.5,78.5"
+             id="path2" />
+          <path
+             fill="none"
+             d="M56.5,63.5 L59.5,63.5"
+             id="path3" />
+          <path
+             fill="none"
+             d="M56.5,48.5 L59.5,48.5"
+             id="path4" />
+          <path
+             fill="none"
+             d="M56.5,33.5 L59.5,33.5"
+             id="path5" />
+          <path
+             fill="none"
+             d="M56.5,18.5 L59.5,18.5"
+             id="path6" />
+          <path
+             fill="none"
+             d="M53.5,70.5 L59.5,70.5"
+             id="path7" />
+          <path
+             fill="none"
+             d="M53.5,55.5 L59.5,55.5"
+             id="path8" />
+          <path
+             fill="none"
+             d="M53.5,40.5 L59.5,40.5"
+             id="path9" />
+          <path
+             fill="none"
+             d="M53.5,25.5 L59.5,25.5"
+             id="path10" />
+          <path
+             fill="none"
+             d="M53.5,10.5 L59.5,10.5"
+             id="path11" />
+        </g>
+        <text
+           stroke="none"
+           x="51.5"
+           y="70.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text11">3</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="40.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text12">4</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="10.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text13">5</text>
+      </g>
+    </g>
+    <g
+       id="g21"
+       style="fill:#000000;fill-opacity:1">
+      <clipPath
+         id="clip2">
+        <path
+           d="M5.5,-3.5 L5.5,89.5 L60.5,89.5 L60.5,-3.5 z"
+           clip-rule="evenodd"
+           id="path14" />
+      </clipPath>
+      <g
+         clip-path="url(#clip2)"
+         id="g20"
+         style="fill:#000000;fill-opacity:1">
+        <g
+           fill="#FFFFFF"
+           id="g19"
+           style="fill:#000000;fill-opacity:1">
+          <g
+             transform="translate(13.5,41.5)"
+             id="g16"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g15"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text14"
+                 style="fill:#000000;fill-opacity:1">Ln Adhesion </text>
+            </g>
+          </g>
+          <g
+             transform="translate(29.5,41.5)"
+             id="g18"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g17"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text16"
+                 style="fill:#000000;fill-opacity:1">Strength</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g34">
+      <clipPath
+         id="clip3">
+        <path
+           d="M5.5,80.5 L5.5,173.5 L60.5,173.5 L60.5,80.5 z"
+           clip-rule="evenodd"
+           id="path21" />
+      </clipPath>
+      <g
+         clip-path="url(#clip3)"
+         id="g33">
+        <g
+           stroke="#A5A5A5"
+           id="g31">
+          <path
+             fill="none"
+             d="M56.5,162.5 L59.5,162.5"
+             id="path22" />
+          <path
+             fill="none"
+             d="M56.5,147.5 L59.5,147.5"
+             id="path23" />
+          <path
+             fill="none"
+             d="M56.5,132.5 L59.5,132.5"
+             id="path24" />
+          <path
+             fill="none"
+             d="M56.5,117.5 L59.5,117.5"
+             id="path25" />
+          <path
+             fill="none"
+             d="M56.5,102.5 L59.5,102.5"
+             id="path26" />
+          <path
+             fill="none"
+             d="M53.5,154.5 L59.5,154.5"
+             id="path27" />
+          <path
+             fill="none"
+             d="M53.5,139.5 L59.5,139.5"
+             id="path28" />
+          <path
+             fill="none"
+             d="M53.5,124.5 L59.5,124.5"
+             id="path29" />
+          <path
+             fill="none"
+             d="M53.5,109.5 L59.5,109.5"
+             id="path30" />
+          <path
+             fill="none"
+             d="M53.5,94.5 L59.5,94.5"
+             id="path31" />
+        </g>
+        <text
+           stroke="none"
+           x="51.5"
+           y="154.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text31">3</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="124.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text32">4</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="94.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text33">5</text>
+      </g>
+    </g>
+    <g
+       id="g41"
+       style="fill:#000000;fill-opacity:1">
+      <clipPath
+         id="clip4">
+        <path
+           d="M5.5,80.5 L5.5,173.5 L60.5,173.5 L60.5,80.5 z"
+           clip-rule="evenodd"
+           id="path34" />
+      </clipPath>
+      <g
+         clip-path="url(#clip4)"
+         id="g40"
+         style="fill:#000000;fill-opacity:1">
+        <g
+           fill="#FFFFFF"
+           id="g39"
+           style="fill:#000000;fill-opacity:1">
+          <g
+             transform="translate(13.5,125.5)"
+             id="g36"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g35"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text34"
+                 style="fill:#000000;fill-opacity:1">Ln Adhesion </text>
+            </g>
+          </g>
+          <g
+             transform="translate(29.5,125.5)"
+             id="g38"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g37"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text36"
+                 style="fill:#000000;fill-opacity:1">Strength</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g54">
+      <clipPath
+         id="clip5">
+        <path
+           d="M5.5,164.5 L5.5,257.5 L60.5,257.5 L60.5,164.5 z"
+           clip-rule="evenodd"
+           id="path41" />
+      </clipPath>
+      <g
+         clip-path="url(#clip5)"
+         id="g53">
+        <g
+           stroke="#A5A5A5"
+           id="g51">
+          <path
+             fill="none"
+             d="M56.5,246.5 L59.5,246.5"
+             id="path42" />
+          <path
+             fill="none"
+             d="M56.5,231.5 L59.5,231.5"
+             id="path43" />
+          <path
+             fill="none"
+             d="M56.5,216.5 L59.5,216.5"
+             id="path44" />
+          <path
+             fill="none"
+             d="M56.5,201.5 L59.5,201.5"
+             id="path45" />
+          <path
+             fill="none"
+             d="M56.5,186.5 L59.5,186.5"
+             id="path46" />
+          <path
+             fill="none"
+             d="M53.5,238.5 L59.5,238.5"
+             id="path47" />
+          <path
+             fill="none"
+             d="M53.5,223.5 L59.5,223.5"
+             id="path48" />
+          <path
+             fill="none"
+             d="M53.5,208.5 L59.5,208.5"
+             id="path49" />
+          <path
+             fill="none"
+             d="M53.5,193.5 L59.5,193.5"
+             id="path50" />
+          <path
+             fill="none"
+             d="M53.5,178.5 L59.5,178.5"
+             id="path51" />
+        </g>
+        <text
+           stroke="none"
+           x="51.5"
+           y="238.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text51">3</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="208.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text52">4</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="178.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text53">5</text>
+      </g>
+    </g>
+    <g
+       id="g61"
+       style="fill:#000000;fill-opacity:1">
+      <clipPath
+         id="clip6">
+        <path
+           d="M5.5,164.5 L5.5,257.5 L60.5,257.5 L60.5,164.5 z"
+           clip-rule="evenodd"
+           id="path54" />
+      </clipPath>
+      <g
+         clip-path="url(#clip6)"
+         id="g60"
+         style="fill:#000000;fill-opacity:1">
+        <g
+           fill="#FFFFFF"
+           id="g59"
+           style="fill:#000000;fill-opacity:1">
+          <g
+             transform="translate(13.5,209.5)"
+             id="g56"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g55"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text54"
+                 style="fill:#000000;fill-opacity:1">Ln Adhesion </text>
+            </g>
+          </g>
+          <g
+             transform="translate(29.5,209.5)"
+             id="g58"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g57"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text56"
+                 style="fill:#000000;fill-opacity:1">Strength</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g74">
+      <clipPath
+         id="clip7">
+        <path
+           d="M5.5,248.5 L5.5,341.5 L60.5,341.5 L60.5,248.5 z"
+           clip-rule="evenodd"
+           id="path61" />
+      </clipPath>
+      <g
+         clip-path="url(#clip7)"
+         id="g73">
+        <g
+           stroke="#A5A5A5"
+           id="g71">
+          <path
+             fill="none"
+             d="M56.5,330.5 L59.5,330.5"
+             id="path62" />
+          <path
+             fill="none"
+             d="M56.5,315.5 L59.5,315.5"
+             id="path63" />
+          <path
+             fill="none"
+             d="M56.5,300.5 L59.5,300.5"
+             id="path64" />
+          <path
+             fill="none"
+             d="M56.5,285.5 L59.5,285.5"
+             id="path65" />
+          <path
+             fill="none"
+             d="M56.5,270.5 L59.5,270.5"
+             id="path66" />
+          <path
+             fill="none"
+             d="M53.5,322.5 L59.5,322.5"
+             id="path67" />
+          <path
+             fill="none"
+             d="M53.5,307.5 L59.5,307.5"
+             id="path68" />
+          <path
+             fill="none"
+             d="M53.5,292.5 L59.5,292.5"
+             id="path69" />
+          <path
+             fill="none"
+             d="M53.5,277.5 L59.5,277.5"
+             id="path70" />
+          <path
+             fill="none"
+             d="M53.5,262.5 L59.5,262.5"
+             id="path71" />
+        </g>
+        <text
+           stroke="none"
+           x="51.5"
+           y="322.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text71">3</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="292.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text72">4</text>
+        <text
+           stroke="none"
+           x="51.5"
+           y="262.5"
+           dy="4.97"
+           text-anchor="end"
+           id="text73">5</text>
+      </g>
+    </g>
+    <g
+       id="g81"
+       style="fill:#000000;fill-opacity:1">
+      <clipPath
+         id="clip8">
+        <path
+           d="M5.5,248.5 L5.5,341.5 L60.5,341.5 L60.5,248.5 z"
+           clip-rule="evenodd"
+           id="path74" />
+      </clipPath>
+      <g
+         clip-path="url(#clip8)"
+         id="g80"
+         style="fill:#000000;fill-opacity:1">
+        <g
+           fill="#FFFFFF"
+           id="g79"
+           style="fill:#000000;fill-opacity:1">
+          <g
+             transform="translate(13.5,293.5)"
+             id="g76"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g75"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text74"
+                 style="fill:#000000;fill-opacity:1">Ln Adhesion </text>
+            </g>
+          </g>
+          <g
+             transform="translate(29.5,293.5)"
+             id="g78"
+             style="fill:#000000;fill-opacity:1">
+            <g
+               transform="rotate(-90)"
+               id="g77"
+               style="fill:#000000;fill-opacity:1">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="middle"
+                 id="text76"
+                 style="fill:#000000;fill-opacity:1">Strength</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g85">
+      <g
+         id="g84">
+        <clipPath
+           id="clip9">
+          <path
+             d="M66.5,6.5 L66.5,78.5 L150.5,78.5 L150.5,6.5 z"
+             clip-rule="evenodd"
+             id="path82" />
+        </clipPath>
+        <g
+           clip-path="url(#clip9)"
+           id="g83">
+          <text
+             stroke="none"
+             x="108.5"
+             y="42.5"
+             text-anchor="middle"
+             id="text82">Printing</text>
+          <text
+             stroke="none"
+             x="108.5"
+             y="54.5"
+             text-anchor="middle"
+             id="text83">Temperature</text>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g86">
+      <path
+         fill="none"
+         d="M59.5,84.5 L59.5,0.5 L157.5,0.5 L157.5,84.5 L59.5,84.5"
+         id="path85" />
+    </g>
+    <g
+       id="g94">
+      <g
+         id="g93">
+        <clipPath
+           id="clip10">
+          <path
+             d="M66.5,90.5 L66.5,162.5 L150.5,162.5 L150.5,90.5 z"
+             clip-rule="evenodd"
+             id="path87" />
+        </clipPath>
+        <g
+           clip-path="url(#clip10)"
+           id="g92">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g88">
+            <path
+               fill="none"
+               d="M66.5,119.1 L73.5,116.92 L80.5,114.99 L87.5,113.32 L94.5,111.9 L101.5,110.74 L108.5,109.84 L115.5,109.19 L122.5,108.8 L129.5,108.66 L136.5,108.78"
+               id="path88" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g89">
+            <path
+               fill="none"
+               d="M66.5,119.76 L73.5,117.57 L80.5,115.64 L87.5,113.97 L94.5,112.56 L101.5,111.4 L108.5,110.49 L115.5,109.85 L122.5,109.45 L129.5,109.32 L136.5,109.44"
+               id="path89" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g90">
+            <text
+               stroke="none"
+               x="150.5"
+               y="108.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text89">0.3</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g91">
+            <text
+               stroke="none"
+               x="150.5"
+               y="122.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text90">0.6</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g95">
+      <path
+         fill="none"
+         d="M59.5,168.5 L59.5,84.5 L157.5,84.5 L157.5,168.5 L59.5,168.5"
+         id="path94" />
+    </g>
+    <g
+       id="g103">
+      <g
+         id="g102">
+        <clipPath
+           id="clip11">
+          <path
+             d="M66.5,174.5 L66.5,246.5 L150.5,246.5 L150.5,174.5 z"
+             clip-rule="evenodd"
+             id="path96" />
+        </clipPath>
+        <g
+           clip-path="url(#clip11)"
+           id="g101">
+          <g
+             stroke="#D44958"
+             id="g97">
+            <path
+               fill="none"
+               d="M66.5,195.32 L73.5,193.63 L80.5,192.21 L87.5,191.03 L94.5,190.12 L101.5,189.46 L108.5,189.05 L115.5,188.9 L122.5,189.01 L129.5,189.37 L136.5,189.99"
+               id="path97"
+               style="stroke:#ff0000;stroke-opacity:1" />
+          </g>
+          <g
+             stroke="#289ABE"
+             id="g98">
+            <path
+               fill="none"
+               d="M66.5,210.58 L73.5,207.9 L80.5,205.47 L87.5,203.3 L94.5,201.39 L101.5,199.73 L108.5,198.33 L115.5,197.18 L122.5,196.29 L129.5,195.65 L136.5,195.27"
+               id="path98"
+               style="stroke:#ff8080;stroke-opacity:1" />
+          </g>
+          <g
+             fill="#D44958"
+             font-size="9"
+             id="g99">
+            <text
+               stroke="none"
+               x="150.5"
+               y="189.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text98"
+               style="fill:#ff0000;fill-opacity:1">0.2</text>
+          </g>
+          <g
+             fill="#289ABE"
+             font-size="9"
+             id="g100">
+            <text
+               stroke="none"
+               x="150.5"
+               y="203.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text99"
+               style="fill:#ff8080;fill-opacity:1">0.3</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g104">
+      <path
+         fill="none"
+         d="M59.5,252.5 L59.5,168.5 L157.5,168.5 L157.5,252.5 L59.5,252.5"
+         id="path103" />
+    </g>
+    <g
+       id="g112">
+      <g
+         id="g111">
+        <clipPath
+           id="clip12">
+          <path
+             d="M66.5,258.5 L66.5,330.5 L150.5,330.5 L150.5,258.5 z"
+             clip-rule="evenodd"
+             id="path105" />
+        </clipPath>
+        <g
+           clip-path="url(#clip12)"
+           id="g110">
+          <g
+             stroke="#D44958"
+             id="g106">
+            <path
+               fill="none"
+               d="M66.5,305.29 L73.5,303.22 L80.5,301.41 L87.5,299.84 L94.5,298.54 L101.5,297.49 L108.5,296.7 L115.5,296.16 L122.5,295.88 L129.5,295.86 L136.5,296.09"
+               id="path106"
+               style="stroke:#ff0000;stroke-opacity:1" />
+          </g>
+          <g
+             stroke="#289ABE"
+             id="g107">
+            <path
+               fill="none"
+               d="M66.5,279.85 L73.5,277.55 L80.5,275.52 L87.5,273.73 L94.5,272.21 L101.5,270.94 L108.5,269.92 L115.5,269.16 L122.5,268.66 L129.5,268.41 L136.5,268.42"
+               id="path107"
+               style="stroke:#ff8080;stroke-opacity:1" />
+          </g>
+          <g
+             fill="#D44958"
+             font-size="9"
+             id="g108">
+            <text
+               stroke="none"
+               x="150.5"
+               y="296.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text107"
+               style="fill:#ff0000;fill-opacity:1">1.5</text>
+          </g>
+          <g
+             fill="#289ABE"
+             font-size="9"
+             id="g109">
+            <text
+               stroke="none"
+               x="150.5"
+               y="272.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text108"
+               style="fill:#ff8080;fill-opacity:1">2.5</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g113">
+      <path
+         fill="none"
+         d="M59.5,336.5 L59.5,252.5 L157.5,252.5 L157.5,336.5 L59.5,336.5"
+         id="path112" />
+    </g>
+    <g
+       id="g136">
+      <clipPath
+         id="clip13">
+        <path
+           d="M56.5,336.5 L56.5,368.5 L161.5,368.5 L161.5,336.5 z"
+           clip-rule="evenodd"
+           id="path113" />
+      </clipPath>
+      <g
+         clip-path="url(#clip13)"
+         id="g135">
+        <g
+           stroke="#A5A5A5"
+           id="g123">
+          <path
+             fill="none"
+             d="M75.5,336.5 L75.5,339.5"
+             id="path114" />
+          <path
+             fill="none"
+             d="M92.5,336.5 L92.5,339.5"
+             id="path115" />
+          <path
+             fill="none"
+             d="M110.5,336.5 L110.5,339.5"
+             id="path116" />
+          <path
+             fill="none"
+             d="M127.5,336.5 L127.5,339.5"
+             id="path117" />
+          <path
+             fill="none"
+             d="M145.5,336.5 L145.5,339.5"
+             id="path118" />
+          <path
+             fill="none"
+             d="M66.5,336.5 L66.5,342.5"
+             id="path119" />
+          <path
+             fill="none"
+             d="M84.5,336.5 L84.5,342.5"
+             id="path120" />
+          <path
+             fill="none"
+             d="M101.5,336.5 L101.5,342.5"
+             id="path121" />
+          <path
+             fill="none"
+             d="M119.5,336.5 L119.5,342.5"
+             id="path122" />
+          <path
+             fill="none"
+             d="M136.5,336.5 L136.5,342.5"
+             id="path123" />
+        </g>
+        <g
+           id="g134">
+          <g
+             transform="translate(66.5,344.5)"
+             id="g125">
+            <g
+               transform="rotate(-90)"
+               id="g124">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text123">200</text>
+            </g>
+          </g>
+          <g
+             transform="translate(84.5,344.5)"
+             id="g127">
+            <g
+               transform="rotate(-90)"
+               id="g126">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text125">210</text>
+            </g>
+          </g>
+          <g
+             transform="translate(101.5,344.5)"
+             id="g129">
+            <g
+               transform="rotate(-90)"
+               id="g128">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text127">220</text>
+            </g>
+          </g>
+          <g
+             transform="translate(119.5,344.5)"
+             id="g131">
+            <g
+               transform="rotate(-90)"
+               id="g130">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text129">230</text>
+            </g>
+          </g>
+          <g
+             transform="translate(136.5,344.5)"
+             id="g133">
+            <g
+               transform="rotate(-90)"
+               id="g132">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text131">240</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g138">
+      <clipPath
+         id="clip14">
+        <path
+           d="M56.5,336.5 L56.5,368.5 L161.5,368.5 L161.5,336.5 z"
+           clip-rule="evenodd"
+           id="path136" />
+      </clipPath>
+      <g
+         clip-path="url(#clip14)"
+         id="g137" />
+    </g>
+    <g
+       id="g146">
+      <g
+         id="g145">
+        <clipPath
+           id="clip15">
+          <path
+             d="M164.5,6.5 L164.5,78.5 L248.5,78.5 L248.5,6.5 z"
+             clip-rule="evenodd"
+             id="path139" />
+        </clipPath>
+        <g
+           clip-path="url(#clip15)"
+           id="g144">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g140">
+            <path
+               fill="none"
+               d="M164.5,35.1 L171.5,34.99 L178.5,34.93 L185.5,34.9 L192.5,34.9 L199.5,34.95 L206.5,35.04 L213.5,35.16 L220.5,35.32 L227.5,35.52 L234.5,35.76"
+               id="path140" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g141">
+            <path
+               fill="none"
+               d="M164.5,24.78 L171.5,24.68 L178.5,24.61 L185.5,24.58 L192.5,24.59 L199.5,24.63 L206.5,24.72 L213.5,24.84 L220.5,25 L227.5,25.2 L234.5,25.44"
+               id="path141" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g142">
+            <text
+               stroke="none"
+               x="248.5"
+               y="39.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text141">200</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g143">
+            <text
+               stroke="none"
+               x="248.5"
+               y="25.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text142">240</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g147">
+      <path
+         fill="none"
+         d="M157.5,84.5 L157.5,0.5 L255.5,0.5 L255.5,84.5 L157.5,84.5"
+         id="path146" />
+    </g>
+    <g
+       id="g151">
+      <g
+         id="g150">
+        <clipPath
+           id="clip16">
+          <path
+             d="M164.5,90.5 L164.5,162.5 L248.5,162.5 L248.5,90.5 z"
+             clip-rule="evenodd"
+             id="path148" />
+        </clipPath>
+        <g
+           clip-path="url(#clip16)"
+           id="g149">
+          <text
+             stroke="none"
+             x="206.5"
+             y="126.5"
+             text-anchor="middle"
+             id="text148">Speed</text>
+          <text
+             stroke="none"
+             x="206.5"
+             y="138.5"
+             text-anchor="middle"
+             id="text149">Multiplier</text>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g152">
+      <path
+         fill="none"
+         d="M157.5,168.5 L157.5,84.5 L255.5,84.5 L255.5,168.5 L157.5,168.5"
+         id="path151" />
+    </g>
+    <g
+       id="g160">
+      <g
+         id="g159">
+        <clipPath
+           id="clip17">
+          <path
+             d="M164.5,174.5 L164.5,246.5 L248.5,246.5 L248.5,174.5 z"
+             clip-rule="evenodd"
+             id="path153" />
+        </clipPath>
+        <g
+           clip-path="url(#clip17)"
+           id="g158">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g154">
+            <path
+               fill="none"
+               d="M164.5,189.61 L171.5,189.5 L178.5,189.43 L185.5,189.4 L192.5,189.41 L199.5,189.46 L206.5,189.54 L213.5,189.66 L220.5,189.83 L227.5,190.02 L234.5,190.26"
+               id="path154" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g155">
+            <path
+               fill="none"
+               d="M164.5,199.88 L171.5,199.77 L178.5,199.71 L185.5,199.68 L192.5,199.68 L199.5,199.73 L206.5,199.81 L213.5,199.94 L220.5,200.1 L227.5,200.3 L234.5,200.53"
+               id="path155" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g156">
+            <text
+               stroke="none"
+               x="248.5"
+               y="190.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text155">0.2</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g157">
+            <text
+               stroke="none"
+               x="248.5"
+               y="204.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text156">0.3</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g161">
+      <path
+         fill="none"
+         d="M157.5,252.5 L157.5,168.5 L255.5,168.5 L255.5,252.5 L157.5,252.5"
+         id="path160" />
+    </g>
+    <g
+       id="g169">
+      <g
+         id="g168">
+        <clipPath
+           id="clip18">
+          <path
+             d="M164.5,258.5 L164.5,330.5 L248.5,330.5 L248.5,258.5 z"
+             clip-rule="evenodd"
+             id="path162" />
+        </clipPath>
+        <g
+           clip-path="url(#clip18)"
+           id="g167">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g163">
+            <path
+               fill="none"
+               d="M164.5,297.64 L171.5,297.54 L178.5,297.47 L185.5,297.44 L192.5,297.45 L199.5,297.49 L206.5,297.58 L213.5,297.7 L220.5,297.86 L227.5,298.06 L234.5,298.3"
+               id="path163" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g164">
+            <path
+               fill="none"
+               d="M164.5,271.09 L171.5,270.98 L178.5,270.91 L185.5,270.88 L192.5,270.89 L199.5,270.94 L206.5,271.02 L213.5,271.14 L220.5,271.3 L227.5,271.5 L234.5,271.74"
+               id="path164" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g165">
+            <text
+               stroke="none"
+               x="248.5"
+               y="298.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text164">1.5</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g166">
+            <text
+               stroke="none"
+               x="248.5"
+               y="272.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text165">2.5</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g170">
+      <path
+         fill="none"
+         d="M157.5,336.5 L157.5,252.5 L255.5,252.5 L255.5,336.5 L157.5,336.5"
+         id="path169" />
+    </g>
+    <g
+       id="g189">
+      <clipPath
+         id="clip19">
+        <path
+           d="M154.5,336.5 L154.5,368.5 L259.5,368.5 L259.5,336.5 z"
+           clip-rule="evenodd"
+           id="path170" />
+      </clipPath>
+      <g
+         clip-path="url(#clip19)"
+         id="g188">
+        <g
+           stroke="#A5A5A5"
+           id="g178">
+          <path
+             fill="none"
+             d="M176.5,336.5 L176.5,339.5"
+             id="path171" />
+          <path
+             fill="none"
+             d="M199.5,336.5 L199.5,339.5"
+             id="path172" />
+          <path
+             fill="none"
+             d="M222.5,336.5 L222.5,339.5"
+             id="path173" />
+          <path
+             fill="none"
+             d="M246.5,336.5 L246.5,339.5"
+             id="path174" />
+          <path
+             fill="none"
+             d="M164.5,336.5 L164.5,342.5"
+             id="path175" />
+          <path
+             fill="none"
+             d="M187.5,336.5 L187.5,342.5"
+             id="path176" />
+          <path
+             fill="none"
+             d="M211.5,336.5 L211.5,342.5"
+             id="path177" />
+          <path
+             fill="none"
+             d="M234.5,336.5 L234.5,342.5"
+             id="path178" />
+        </g>
+        <g
+           id="g187">
+          <g
+             transform="translate(164.5,344.5)"
+             id="g180">
+            <g
+               transform="rotate(-90)"
+               id="g179">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text178">0.3</text>
+            </g>
+          </g>
+          <g
+             transform="translate(187.5,344.5)"
+             id="g182">
+            <g
+               transform="rotate(-90)"
+               id="g181">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text180">0.4</text>
+            </g>
+          </g>
+          <g
+             transform="translate(211.5,344.5)"
+             id="g184">
+            <g
+               transform="rotate(-90)"
+               id="g183">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text182">0.5</text>
+            </g>
+          </g>
+          <g
+             transform="translate(234.5,344.5)"
+             id="g186">
+            <g
+               transform="rotate(-90)"
+               id="g185">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text184">0.6</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g191">
+      <clipPath
+         id="clip20">
+        <path
+           d="M154.5,336.5 L154.5,368.5 L259.5,368.5 L259.5,336.5 z"
+           clip-rule="evenodd"
+           id="path189" />
+      </clipPath>
+      <g
+         clip-path="url(#clip20)"
+         id="g190" />
+    </g>
+    <g
+       id="g199">
+      <g
+         id="g198">
+        <clipPath
+           id="clip21">
+          <path
+             d="M262.5,6.5 L262.5,78.5 L346.5,78.5 L346.5,6.5 z"
+             clip-rule="evenodd"
+             id="path192" />
+        </clipPath>
+        <g
+           clip-path="url(#clip21)"
+           id="g197">
+          <g
+             stroke="#D44958"
+             id="g193">
+            <path
+               fill="none"
+               d="M262.5,27.32 L269.5,28.85 L276.5,30.37 L283.5,31.9 L290.5,33.42 L297.5,34.95 L304.5,36.48 L311.5,38 L318.5,39.53 L325.5,41.06 L332.5,42.58"
+               id="path193"
+               style="stroke:#ff0000;stroke-opacity:1" />
+          </g>
+          <g
+             stroke="#289ABE"
+             id="g194">
+            <path
+               fill="none"
+               d="M262.5,21.99 L269.5,22.52 L276.5,23.05 L283.5,23.58 L290.5,24.11 L297.5,24.63 L304.5,25.16 L311.5,25.69 L318.5,26.22 L325.5,26.75 L332.5,27.27"
+               id="path194"
+               style="stroke:#ff8080;stroke-opacity:1" />
+          </g>
+          <g
+             fill="#D44958"
+             font-size="9"
+             id="g195">
+            <text
+               stroke="none"
+               x="346.5"
+               y="42.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text194"
+               style="fill:#ff0000;fill-opacity:1">200</text>
+          </g>
+          <g
+             fill="#289ABE"
+             font-size="9"
+             id="g196">
+            <text
+               stroke="none"
+               x="346.5"
+               y="27.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text195"
+               style="fill:#ff8080;fill-opacity:1">240</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g200">
+      <path
+         fill="none"
+         d="M255.5,84.5 L255.5,0.5 L353.5,0.5 L353.5,84.5 L255.5,84.5"
+         id="path199" />
+    </g>
+    <g
+       id="g208">
+      <g
+         id="g207">
+        <clipPath
+           id="clip22">
+          <path
+             d="M262.5,90.5 L262.5,162.5 L346.5,162.5 L346.5,90.5 z"
+             clip-rule="evenodd"
+             id="path201" />
+        </clipPath>
+        <g
+           clip-path="url(#clip22)"
+           id="g206">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g202">
+            <path
+               fill="none"
+               d="M262.5,105.61 L269.5,106.63 L276.5,107.66 L283.5,108.69 L290.5,109.72 L297.5,110.74 L304.5,111.77 L311.5,112.8 L318.5,113.83 L325.5,114.85 L332.5,115.88"
+               id="path202" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g203">
+            <path
+               fill="none"
+               d="M262.5,106.26 L269.5,107.29 L276.5,108.32 L283.5,109.34 L290.5,110.37 L297.5,111.4 L304.5,112.43 L311.5,113.45 L318.5,114.48 L325.5,115.51 L332.5,116.53"
+               id="path203" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g204">
+            <text
+               stroke="none"
+               x="346.5"
+               y="115.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text203">0.3</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g205">
+            <text
+               stroke="none"
+               x="346.5"
+               y="129.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text204">0.6</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g209">
+      <path
+         fill="none"
+         d="M255.5,168.5 L255.5,84.5 L353.5,84.5 L353.5,168.5 L255.5,168.5"
+         id="path208" />
+    </g>
+    <g
+       id="g213">
+      <g
+         id="g212">
+        <clipPath
+           id="clip23">
+          <path
+             d="M262.5,174.5 L262.5,246.5 L346.5,246.5 L346.5,174.5 z"
+             clip-rule="evenodd"
+             id="path210" />
+        </clipPath>
+        <g
+           clip-path="url(#clip23)"
+           id="g211">
+          <text
+             stroke="none"
+             x="304.5"
+             y="210.5"
+             text-anchor="middle"
+             id="text210">Z Offset</text>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g214">
+      <path
+         fill="none"
+         d="M255.5,252.5 L255.5,168.5 L353.5,168.5 L353.5,252.5 L255.5,252.5"
+         id="path213" />
+    </g>
+    <g
+       id="g222">
+      <g
+         id="g221">
+        <clipPath
+           id="clip24">
+          <path
+             d="M262.5,258.5 L262.5,330.5 L346.5,330.5 L346.5,258.5 z"
+             clip-rule="evenodd"
+             id="path215" />
+        </clipPath>
+        <g
+           clip-path="url(#clip24)"
+           id="g220">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g216">
+            <path
+               fill="none"
+               d="M262.5,292.36 L269.5,293.38 L276.5,294.41 L283.5,295.44 L290.5,296.46 L297.5,297.49 L304.5,298.52 L311.5,299.55 L318.5,300.57 L325.5,301.6 L332.5,302.63"
+               id="path216" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g217">
+            <path
+               fill="none"
+               d="M262.5,265.8 L269.5,266.83 L276.5,267.85 L283.5,268.88 L290.5,269.91 L297.5,270.94 L304.5,271.96 L311.5,272.99 L318.5,274.02 L325.5,275.05 L332.5,276.07"
+               id="path217" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g218">
+            <text
+               stroke="none"
+               x="346.5"
+               y="302.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text217">1.5</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g219">
+            <text
+               stroke="none"
+               x="346.5"
+               y="276.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text218">2.5</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g223">
+      <path
+         fill="none"
+         d="M255.5,336.5 L255.5,252.5 L353.5,252.5 L353.5,336.5 L255.5,336.5"
+         id="path222" />
+    </g>
+    <g
+       id="g247">
+      <clipPath
+         id="clip25">
+        <path
+           d="M252.5,336.5 L252.5,368.5 L357.5,368.5 L357.5,336.5 z"
+           clip-rule="evenodd"
+           id="path223" />
+      </clipPath>
+      <g
+         clip-path="url(#clip25)"
+         id="g246">
+        <g
+           stroke="#A5A5A5"
+           id="g230">
+          <path
+             fill="none"
+             d="M262.5,336.5 L262.5,342.5"
+             id="path224" />
+          <path
+             fill="none"
+             d="M276.5,336.5 L276.5,342.5"
+             id="path225" />
+          <path
+             fill="none"
+             d="M290.5,336.5 L290.5,342.5"
+             id="path226" />
+          <path
+             fill="none"
+             d="M304.5,336.5 L304.5,342.5"
+             id="path227" />
+          <path
+             fill="none"
+             d="M318.5,336.5 L318.5,342.5"
+             id="path228" />
+          <path
+             fill="none"
+             d="M332.5,336.5 L332.5,342.5"
+             id="path229" />
+          <path
+             fill="none"
+             d="M346.5,336.5 L346.5,342.5"
+             id="path230" />
+        </g>
+        <g
+           id="g245">
+          <g
+             transform="translate(262.5,344.5)"
+             id="g232">
+            <g
+               transform="rotate(-90)"
+               id="g231">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text230">0.2</text>
+            </g>
+          </g>
+          <g
+             transform="translate(276.5,344.5)"
+             id="g234">
+            <g
+               transform="rotate(-90)"
+               id="g233">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text232">0.22</text>
+            </g>
+          </g>
+          <g
+             transform="translate(290.5,344.5)"
+             id="g236">
+            <g
+               transform="rotate(-90)"
+               id="g235">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text234">0.24</text>
+            </g>
+          </g>
+          <g
+             transform="translate(304.5,344.5)"
+             id="g238">
+            <g
+               transform="rotate(-90)"
+               id="g237">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text236">0.26</text>
+            </g>
+          </g>
+          <g
+             transform="translate(318.5,344.5)"
+             id="g240">
+            <g
+               transform="rotate(-90)"
+               id="g239">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text238">0.28</text>
+            </g>
+          </g>
+          <g
+             transform="translate(332.5,344.5)"
+             id="g242">
+            <g
+               transform="rotate(-90)"
+               id="g241">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text240">0.3</text>
+            </g>
+          </g>
+          <g
+             transform="translate(346.5,344.5)"
+             id="g244">
+            <g
+               transform="rotate(-90)"
+               id="g243">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text242">0.32</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g249">
+      <clipPath
+         id="clip26">
+        <path
+           d="M252.5,336.5 L252.5,368.5 L357.5,368.5 L357.5,336.5 z"
+           clip-rule="evenodd"
+           id="path247" />
+      </clipPath>
+      <g
+         clip-path="url(#clip26)"
+         id="g248" />
+    </g>
+    <g
+       fill="#FFFFFF"
+       id="g250" />
+    <g
+       id="g257">
+      <g
+         id="g256">
+        <clipPath
+           id="clip27">
+          <path
+             d="M360.5,6.5 L360.5,78.5 L444.5,78.5 L444.5,6.5 z"
+             clip-rule="evenodd"
+             id="path250" />
+        </clipPath>
+        <g
+           clip-path="url(#clip27)"
+           id="g255">
+          <g
+             stroke="#D44958"
+             id="g251">
+            <path
+               fill="none"
+               d="M360.5,53.29 L367.5,48.73 L374.5,44.61 L381.5,40.94 L388.5,37.72 L395.5,34.95 L402.5,32.63 L409.5,30.76 L416.5,29.34 L423.5,28.37 L430.5,27.85"
+               id="path251"
+               style="stroke:#ff0000;stroke-opacity:1" />
+          </g>
+          <g
+             stroke="#289ABE"
+             id="g252">
+            <path
+               fill="none"
+               d="M360.5,44.09 L367.5,39.3 L374.5,34.96 L381.5,31.07 L388.5,27.63 L395.5,24.63 L402.5,22.09 L409.5,20 L416.5,18.36 L423.5,17.16 L430.5,16.42"
+               id="path252"
+               style="stroke:#ff8080;stroke-opacity:1" />
+          </g>
+          <g
+             fill="#D44958"
+             font-size="9"
+             id="g253">
+            <text
+               stroke="none"
+               x="444.5"
+               y="34.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text252"
+               style="fill:#ff0000;fill-opacity:1">200</text>
+          </g>
+          <g
+             fill="#289ABE"
+             font-size="9"
+             id="g254">
+            <text
+               stroke="none"
+               x="444.5"
+               y="20.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text253"
+               style="fill:#ff8080;fill-opacity:1">240</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g258">
+      <path
+         fill="none"
+         d="M353.5,84.5 L353.5,0.5 L451.5,0.5 L451.5,84.5 L353.5,84.5"
+         id="path257" />
+    </g>
+    <g
+       id="g266">
+      <g
+         id="g265">
+        <clipPath
+           id="clip28">
+          <path
+             d="M360.5,90.5 L360.5,162.5 L444.5,162.5 L444.5,90.5 z"
+             clip-rule="evenodd"
+             id="path259" />
+        </clipPath>
+        <g
+           clip-path="url(#clip28)"
+           id="g264">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g260">
+            <path
+               fill="none"
+               d="M360.5,129.64 L367.5,124.96 L374.5,120.73 L381.5,116.95 L388.5,113.62 L395.5,110.74 L402.5,108.31 L409.5,106.33 L416.5,104.8 L423.5,103.72 L430.5,103.09"
+               id="path260" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g261">
+            <path
+               fill="none"
+               d="M360.5,130.3 L367.5,125.62 L374.5,121.39 L381.5,117.61 L388.5,114.28 L395.5,111.4 L402.5,108.97 L409.5,106.99 L416.5,105.45 L423.5,104.37 L430.5,103.74"
+               id="path261" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g262">
+            <text
+               stroke="none"
+               x="444.5"
+               y="104.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text261">0.3</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g263">
+            <text
+               stroke="none"
+               x="444.5"
+               y="118.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text262">0.6</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g267">
+      <path
+         fill="none"
+         d="M353.5,168.5 L353.5,84.5 L451.5,84.5 L451.5,168.5 L353.5,168.5"
+         id="path266" />
+    </g>
+    <g
+       id="g275">
+      <g
+         id="g274">
+        <clipPath
+           id="clip29">
+          <path
+             d="M360.5,174.5 L360.5,246.5 L444.5,246.5 L444.5,174.5 z"
+             clip-rule="evenodd"
+             id="path268" />
+        </clipPath>
+        <g
+           clip-path="url(#clip29)"
+           id="g273">
+          <g
+             stroke="#F0C1C6"
+             stroke-dasharray="2, 2"
+             id="g269">
+            <path
+               fill="none"
+               d="M360.5,208.36 L367.5,203.68 L374.5,199.45 L381.5,195.67 L388.5,192.34 L395.5,189.46 L402.5,187.03 L409.5,185.04 L416.5,183.51 L423.5,182.43 L430.5,181.8"
+               id="path269" />
+          </g>
+          <g
+             stroke="#C0E6F2"
+             stroke-dasharray="2, 2"
+             id="g270">
+            <path
+               fill="none"
+               d="M360.5,218.63 L367.5,213.95 L374.5,209.72 L381.5,205.94 L388.5,202.61 L395.5,199.73 L402.5,197.3 L409.5,195.32 L416.5,193.79 L423.5,192.7 L430.5,192.07"
+               id="path270" />
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#F0C1C6"
+             font-size="9"
+             id="g271">
+            <text
+               stroke="none"
+               x="444.5"
+               y="188.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text270">0.2</text>
+          </g>
+          <g
+             stroke-dasharray="2, 2"
+             fill="#C0E6F2"
+             font-size="9"
+             id="g272">
+            <text
+               stroke="none"
+               x="444.5"
+               y="202.5"
+               dy="-2.34"
+               text-anchor="end"
+               id="text271">0.3</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g276">
+      <path
+         fill="none"
+         d="M353.5,252.5 L353.5,168.5 L451.5,168.5 L451.5,252.5 L353.5,252.5"
+         id="path275" />
+    </g>
+    <g
+       id="g280">
+      <g
+         id="g279">
+        <clipPath
+           id="clip30">
+          <path
+             d="M360.5,258.5 L360.5,330.5 L444.5,330.5 L444.5,258.5 z"
+             clip-rule="evenodd"
+             id="path277" />
+        </clipPath>
+        <g
+           clip-path="url(#clip30)"
+           id="g278">
+          <text
+             stroke="none"
+             x="402.5"
+             y="294.5"
+             text-anchor="middle"
+             id="text277">Flow</text>
+          <text
+             stroke="none"
+             x="402.5"
+             y="306.5"
+             text-anchor="middle"
+             id="text278">Multiplier</text>
+        </g>
+      </g>
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g281">
+      <path
+         fill="none"
+         d="M353.5,336.5 L353.5,252.5 L451.5,252.5 L451.5,336.5 L353.5,336.5"
+         id="path280" />
+    </g>
+    <g
+       id="g302">
+      <clipPath
+         id="clip31">
+        <path
+           d="M350.5,336.5 L350.5,368.5 L455.5,368.5 L455.5,336.5 z"
+           clip-rule="evenodd"
+           id="path281" />
+      </clipPath>
+      <g
+         clip-path="url(#clip31)"
+         id="g301">
+        <g
+           stroke="#A5A5A5"
+           id="g287">
+          <path
+             fill="none"
+             d="M367.5,336.5 L367.5,342.5"
+             id="path282" />
+          <path
+             fill="none"
+             d="M381.5,336.5 L381.5,342.5"
+             id="path283" />
+          <path
+             fill="none"
+             d="M395.5,336.5 L395.5,342.5"
+             id="path284" />
+          <path
+             fill="none"
+             d="M409.5,336.5 L409.5,342.5"
+             id="path285" />
+          <path
+             fill="none"
+             d="M423.5,336.5 L423.5,342.5"
+             id="path286" />
+          <path
+             fill="none"
+             d="M437.5,336.5 L437.5,342.5"
+             id="path287" />
+        </g>
+        <g
+           id="g300">
+          <g
+             transform="translate(367.5,344.5)"
+             id="g289">
+            <g
+               transform="rotate(-90)"
+               id="g288">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text287">1.6</text>
+            </g>
+          </g>
+          <g
+             transform="translate(381.5,344.5)"
+             id="g291">
+            <g
+               transform="rotate(-90)"
+               id="g290">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text289">1.8</text>
+            </g>
+          </g>
+          <g
+             transform="translate(395.5,344.5)"
+             id="g293">
+            <g
+               transform="rotate(-90)"
+               id="g292">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text291">2</text>
+            </g>
+          </g>
+          <g
+             transform="translate(409.5,344.5)"
+             id="g295">
+            <g
+               transform="rotate(-90)"
+               id="g294">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text293">2.2</text>
+            </g>
+          </g>
+          <g
+             transform="translate(423.5,344.5)"
+             id="g297">
+            <g
+               transform="rotate(-90)"
+               id="g296">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text295">2.4</text>
+            </g>
+          </g>
+          <g
+             transform="translate(437.5,344.5)"
+             id="g299">
+            <g
+               transform="rotate(-90)"
+               id="g298">
+              <text
+                 stroke="none"
+                 dy="4.97"
+                 text-anchor="end"
+                 id="text297">2.6</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g304">
+      <clipPath
+         id="clip32">
+        <path
+           d="M350.5,336.5 L350.5,368.5 L455.5,368.5 L455.5,336.5 z"
+           clip-rule="evenodd"
+           id="path302" />
+      </clipPath>
+      <g
+         clip-path="url(#clip32)"
+         id="g303" />
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g309">
+      <path
+         fill="none"
+         d="M451.5,84.5 L451.5,0.5"
+         id="path308" />
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g314">
+      <path
+         fill="none"
+         d="M451.5,168.5 L451.5,84.5"
+         id="path313" />
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g319">
+      <path
+         fill="none"
+         d="M451.5,252.5 L451.5,168.5"
+         id="path318" />
+    </g>
+    <g
+       stroke-linecap="square"
+       stroke="#A5A5A5"
+       id="g324">
+      <path
+         fill="none"
+         d="M451.5,336.5 L451.5,252.5"
+         id="path323" />
+    </g>
+  </g>
+</svg>
