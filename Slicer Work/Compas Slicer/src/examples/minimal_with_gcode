@@ -1,0 +1,32 @@
+from pathlib import Path
+from compas.datastructures import Mesh
+from compas.geometry import Point
+
+from compas_slicer.slicers import PlanarSlicer
+from compas_slicer.pre_processing import move_mesh_to_point
+from compas_slicer.post_processing import generate_brim, simplify_paths_rdp
+from compas_slicer.print_organization import PlanarPrintOrganizer, set_extruder_toggle
+from compas_slicer.print_organization import create_gcode_text
+from compas_slicer.config import GcodeConfig
+
+# Load and position mesh
+script_dir = Path(__file__).parent                          # grab directory this script is within
+mesh = Mesh.from_obj(str(script_dir / "swept_arc.obj"))
+move_mesh_to_point(mesh, Point(100, 100, 0))
+
+# Slice NO INFILL
+slicer = PlanarSlicer(mesh, layer_height=0.2)
+slicer.slice_model()
+
+# Post-processing
+generate_brim(slicer, layer_width=0.4, number_of_brim_offsets=3)
+simplify_paths_rdp(slicer, threshold=0.1)
+
+# Print organization
+organizer = PlanarPrintOrganizer(slicer)
+organizer.create_printpoints()
+set_extruder_toggle(organizer, slicer)
+
+# Generate G-code
+gcode = create_gcode_text(organizer, GcodeConfig())
+Path(str(script_dir / "output.gcode")).write_text(gcode)
