@@ -206,7 +206,7 @@ Our lack of fit test shows error in model prediction (lack of fit MSE) is very c
 
 
 *[Residual Analysis](https://support.minitab.com/en-us/minitab/help-and-how-to/statistical-modeling/doe/how-to/response-surface/analyze-response-surface-design/interpret-the-results/key-results/)*
-Looking first at our residuals by predicted value, points appear roughly evenly distributed around 0, indicating unbiased error. There is no clear linear trend in variance (the residuals do not expand or contract with increasing predicted value). Something to note, however, is that the variance seems to increase around an expected value ranging ~70-85 lbs, which may indicate heteroskedasticity; I won't worry about this for now. See also this [blog](https://danieljhocking.wordpress.com/2011/07/18/model-validation-interpreting-residual-plots/) for description in analysis and this [forum post](https://community.jmp.com/t5/Discussions/Test-for-homo-heteroscedacity-in-JMP/td-p/7737?utm_source=chatgpt.com) for a description of heteroskedasticity test implementation in JMP.
+Looking first at our residuals by predicted value, points appear roughly evenly distributed around 0, indicating unbiased error. There is no clear linear trend in variance (the residuals do not expand or contract with increasing predicted value). Something to note, however, is that the variance seems to increase around an expected value ranging ~70-85 lbs, which may indicate heteroscedasticity; I won't worry about this for now. See also this [blog](https://danieljhocking.wordpress.com/2011/07/18/model-validation-interpreting-residual-plots/) for description in analysis and this [forum post](https://community.jmp.com/t5/Discussions/Test-for-homo-heteroscedacity-in-JMP/td-p/7737?utm_source=chatgpt.com) for a description of heteroscedasticity test implementation in JMP.
 ![residual by predicted](/Optimization%20Testing/Final%20Model%20JMP%20Results/Residual%20Analysis%20-%20Residual%20by%20Predicted.png)
 
 
@@ -401,62 +401,44 @@ Same as [variance testing](#printed-geometry-1)
 See this [file](/Optimization%20Testing/Optimal%20Design%20Runs.xlsx).
 
 ### Initial Results
-**Standard Least Squares Model**
-We start by building a standard least squares regression model with the same terms used to build the runs.
-
-*Model Validation*
-There is a clear megaphone shape in residuals by predicted value, implying that variance in adhesion strength increases as adhesion strength increases. Standard least squares models assume homoskedasticity, which appears to be violated here.
-
-*Model Comparison*
-I modeled the data collected here with standard least squares, ln-transformed adhesion strength data, box-cox-transformed data, weighted least squares, and log-linear variance models. All of these results show similar model effects for each term, but differ in which terms they find statistically significant.
+**Standard Least Squares (SLS) Model**
+We start by building a standard least squares regression model with the same model terms used to build the runs. However, there is a clear megaphone shape in residuals by predicted value, implying that variance in adhesion strength increases as adhesion strength increases. Standard least squares models assume homoscedasticity, which this observation violates.
 
 ### Wider Variance Search
-When building our runs, we relied on an assumption of homoskedasticity, and so placed many replicates at the center point of the design space. Now knowing that variance changes with adhesion strength, it's important that we get estimate of the pure error across the entire workspace. Points were hand-chosen for this with the following logic:
+When building our runs, we relied on an assumption of homoscedasticity, and so placed many replicates around the center of the design space. Now knowing that variance changes with adhesion strength, it's important that we get estimate of the pure error across the entire workspace. Points were hand-chosen for this with the following logic:
 
 1) Using the SLS model, predicted responses range from ~20 lbs to ~140 lbs, which I break up into 20 lb bins (20 to 40, 40 to 60, etc.) for a total of 6 bins.
 2) From each bin, I select one point to replicate (true replicate, including mandrel)
 3) When selecting points, I make sure across the 6 bins, all 6 mandrels are used (different mandrel for each bin) so as to increase testing efficiency
 4) I try to select points with predicted value at the middle of each bin and I avoid points which are outside +/- 2 on externally studentized residuals from the SLS model to avoid using potentially outlying points.
 
-It should be ok to use SLS to estimate predicted adhesion strength like this, as the model effects on mean predicted adhesion strength are relatively stable against heteroskedasticity.
+It should be ok to use SLS to estimate predicted adhesion strength like this, as the model effects on mean predicted adhesion strength are relatively stable against heteroscedasticity.
 
-I run these samples twice to get 2 repeats in a wider range across the design space.
+I run these samples twice to get 2 repeats in a wider range across the design space (runs are reported in the [experimental notes](#experimental-notes-5)).
+
+### Alternative Models
+**Weighted Least Squares (WLS)**
+Weighted least squares uses an estimate of the error variance to assign more weight to data points in which we have high confidence and less weight to data points in which we have low confidence. To set up WLS in JMP, I followed steps outlined in [Penn State's STAT462 material](https://online.stat.psu.edu/stat462/node/186/) for data who's residual vs fitted value plot resembles a megaphone:
+1. Calculate predicted value and residuals from SLS analysis
+2. Fit abs(residual) against predicted value to get estimates of $\sigma$.
+3. Calculate weights as $1/\sigma^2$
+
+Same model terms uses as in SLS, with addition of weights.
+
+**Loglinear Variance (LLV)**
+This is a model in JMP that simultaneously fits a model of the mean response and a model of the response variance. I assigned the same model terms to the mean model as were used in SLS, and included all main effects (including mandrel) in the model of variance.
+
+### Model Comparison
+See the [data file](/Optimization%20Testing/Figure%20Data%20and%20Model%20Comparison.xlsx) for details, results are summarized here.
+
+All models (SLS, WLS, and LLV) predict very similar effects for modeled terms. Both heteroscedastic models (WLS and LLV) have good residual vs preicted behavior. WLS improved $R^2$ over SLS (0.86 vs 0.75) and had  better AICc than LLV (364.15 vs 898.56).
+
+Both WLS and LLV predict that speed has almost no impact (through main effect or curvature) on adhesion strength. Similarly, both predict that strength is optimized at a maximum flow rate and a minimum z distance. Both predict similar maximum values (130.8 lbs for WLS vs 128.4 lbs for LLV).
+
+The only substantive difference between WLS and LLV models is that WLS does not predict significant curvature in temperature ($p=0.056$ for WLS vs $p=0.0091$ for LLV). Consequently, WLS predicts maximizing temperature maximizes strength, while LLV wants a slightly cooler temperature (234.5 C vs 240 C). We intend to sweep temperature holding other parameters at their optimal setpoints; all other parameters are either insignificant or in agreement between models, so this discrepency can wait to be addressed through that new data.
 
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-*New Model Selection*
-Normalizing residuals by adhesion strength produces a well behaved set of residuals
-
- We need a model that can handle heteroskedasticity. Plotting residuals normalized by predicted adhesion strength vs predicted adhesion strength reveals a well-behaved residual plot. This implies that there is a multiplicative effect between adhesion strength and the residual, also implying a multiplicative effect between at least some model terms and residual. We observe no skewness (no slope to normalized residuals), and no severe outliers (outside $\pm$4 on externally studentized residuals plot). The [loglinear variance model](https://community.jmp.com/t5/Discussions/how-do-i-run-a-model-with-Heteroscedasticity-consistent-standard/td-p/11109/lang/code/ko-KR) estimates variance as:
-
-$$\text{Variance}(y) = e^{Z \lambda}$$
-
-Where "the columns of $Z$ are the regressors for the variance of the response" and "$\lambda$ represents the parameters of the variance model". This model is well able to capture the expected multiplicative effect between model terms and the residual. We include all main effects in the variance model.
-
-**Loglinear Variance Model Validation**
-Residual by predicted now look good: no "bell shape", no skew, no significant offset. Studentized residuals Shows 3 points outside of 2 (in yellow) and one additional point outside of 2 when the first 3 have been excluded (in orange). However, these points weren't excluded as outliers
-
-**Model Results**
-Significant terms on the mean estimate model:
-- Temp
-- Z offset
-- Flow
-- Temp * Z offset
-- Temp * Flow
-- Temp * Temp
-- Flow * Flow
-
-Note that the only model terms deemed insignificant were speed and speed^2. Seeing that almost all model terms were 

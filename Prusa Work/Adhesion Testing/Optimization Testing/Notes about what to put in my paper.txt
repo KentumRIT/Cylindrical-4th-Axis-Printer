@@ -1,0 +1,10 @@
+Notes about what to put in my paper:
+- predicted/adjusted R2 close to each other even if they're not amazing
+- residual graphs to rule out models
+- show that the main effects are similar
+- standardized residuals are residual / RMSE
+- externally studentized residuals
+
+Links that I used:
+https://online.stat.psu.edu/stat462/node/186/?utm_source=chatgpt.com
+https://community.jmp.com/t5/Discussions/How-to-plot-standardized-residual/td-p/20185
