@@ -8,15 +8,15 @@ from PrusaGcodeEditing import GcodeEditor
 
 # Print parameters
 standard_printing_temp = 220                                # deg C
-first_layer_temps = [200, 240, 200, 220, 240, 240]          # layer temps for each print are first layer temp, midpoint, standard printing temp
+first_layer_temps = [260, 260, 260, 260, 260, 260]          # layer temps for each print are first layer temp, midpoint, standard printing temp
 
 ironing_passes = [0, 0, 0, 0, 0, 0]                         # how many times to repeat 1st layer G-code with no additional extrusion
 
-first_layer_speed_mults = [0.45, 0.6, 0.45, 0.45, 0.45, 0.6]  # layer speed multipliers for each print are first layer mult, midpoint, 1.0
+first_layer_speed_mults = [0.6, 0.6, 0.6, 0.6, 0.6, 0.6]  # layer speed multipliers for each print are first layer mult, midpoint, 1.0
 
-z_offsets = [0.2, 0.2, 0.2, 0.3, 0.3, 0.2]               # distance between the mandrel surface and the first layer in the Z direction
+z_offsets = [0.2, 0.2, 0.2, 0.2, 0.2, 0.2]               # distance between the mandrel surface and the first layer in the Z direction
 
-extrusion_mults= [1.5, 1.5, 2.0, 2.5, 1.5, 2.5]                   # multiplier for positive extrusion moves in the first layer
+extrusion_mults= [2.5, 2.5, 2.5, 2.5, 2.5, 2.5]                   # multiplier for positive extrusion moves in the first layer
 
 
 
@@ -58,8 +58,11 @@ start_code, print_code, end_code = editor.edit_gcode(contents,ironing_passes[0],
 
 edited_contents = start_code + print_code
 
+# TEMP ONLY FOR 1,2,3,6
+printing_mandrels = [1,2,5]
+
 # Edit the G-code for each file
-for i in range(1,len(ironing_passes)):
+for i in printing_mandrels:
     # Get the file path to the next .gcode file in the folder arranged alphabetically
     file_path = os.path.join(folder_path, gcode_files[i])
     with open(file_path) as f:
